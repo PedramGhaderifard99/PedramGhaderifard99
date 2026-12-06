@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="GitHub stats">
+<title>GitHub stats</title>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#39d353"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#1f2a37" stroke-width=".6" opacity=".55"/>
+  </pattern>
+  
+</defs>
+<rect x="1" y="1" width="838" height="248" rx="14" fill="#0b0f14"/>
+<rect x="1" y="1" width="838" height="248" rx="14" fill="url(#grid)"/>
+<rect x="1" y="1" width="838" height="248" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".8"/>
+<text x="28" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#39d353">$</text><text x="44" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#7d8b99">github-stats --user PedramGhaderifard99</text>
+<rect x="24.0" y="54" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="42.0" y="80" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">CONTRIBUTIONS</text>
+<text x="42.0" y="114" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#39d353">5</text>
+<text x="262.7" y="114" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">last 12 months</text>
+<rect x="292.7" y="54" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="310.7" y="80" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">COMMITS</text>
+<text x="310.7" y="114" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#22d3ee">5</text>
+<text x="531.3" y="114" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">last 12 months</text>
+<rect x="561.3" y="54" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="579.3" y="80" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">PULL REQUESTS</text>
+<text x="579.3" y="114" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#a78bfa">0</text>
+<text x="800.0" y="114" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">last 12 months</text>
+<rect x="24.0" y="146" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="42.0" y="172" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">PUBLIC REPOS</text>
+<text x="42.0" y="206" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f0b429">3</text>
+<text x="262.7" y="206" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">owned</text>
+<rect x="292.7" y="146" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="310.7" y="172" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">STARS EARNED</text>
+<text x="310.7" y="206" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f472b6">0</text>
+<text x="531.3" y="206" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">all repos</text>
+<rect x="561.3" y="146" width="254.7" height="78" rx="10" fill="#111821" stroke="#1f2a37"/>
+<text x="579.3" y="172" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d8b99">FOLLOWERS</text>
+<text x="579.3" y="206" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#60a5fa">0</text>
+<text x="800.0" y="206" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">on GitHub</text>
+<text x="816" y="34" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8b99">updated 2026-12-06</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="158" viewBox="0 0 840 158" role="img" aria-label="Tech stack">
+<title>Tech stack</title>
+<defs>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#39d353"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#1f2a37" stroke-width=".6" opacity=".55"/>
+  </pattern>
+  
+</defs>
+<rect x="1" y="1" width="838" height="156" rx="14" fill="#0b0f14"/>
+<rect x="1" y="1" width="838" height="156" rx="14" fill="url(#grid)"/>
+<rect x="1" y="1" width="838" height="156" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity=".8"/>
+<text x="28" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#39d353">$</text><text x="44" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#7d8b99">ls ~/toolbox</text>
+<rect x="24.0" y="54" width="72.0" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="40.0" cy="71" r="4.5" fill="#fcc624"/>
+<text x="51.0" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Linux</text>
+<rect x="106.0" y="54" width="63.6" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="122.0" cy="71" r="4.5" fill="#4eaa25"/>
+<text x="133.0" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Bash</text>
+<rect x="179.6" y="54" width="88.8" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="195.6" cy="71" r="4.5" fill="#30d158"/>
+<text x="206.6" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">systemd</text>
+<rect x="278.4" y="54" width="80.4" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="294.4" cy="71" r="4.5" fill="#e95420"/>
+<text x="305.4" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Ubuntu</text>
+<rect x="368.8" y="54" width="80.4" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="384.8" cy="71" r="4.5" fill="#d70a53"/>
+<text x="395.8" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Debian</text>
+<rect x="459.2" y="54" width="122.4" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="475.2" cy="71" r="4.5" fill="#10b981"/>
+<text x="486.2" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Rocky Linux</text>
+<rect x="591.6" y="54" width="55.2" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="607.6" cy="71" r="4.5" fill="#22d3ee"/>
+<text x="618.6" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">SSH</text>
+<rect x="656.8" y="54" width="63.6" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="672.8" cy="71" r="4.5" fill="#a78bfa"/>
+<text x="683.8" y="76" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">cron</text>
+<rect x="24.0" y="100" width="97.2" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="40.0" cy="117" r="4.5" fill="#60a5fa"/>
+<text x="51.0" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">journald</text>
+<rect x="131.2" y="100" width="105.6" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="147.2" cy="117" r="4.5" fill="#f0b429"/>
+<text x="158.2" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">awk / sed</text>
+<rect x="246.8" y="100" width="55.2" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="262.8" cy="117" r="4.5" fill="#f05032"/>
+<text x="273.8" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Git</text>
+<rect x="312.0" y="100" width="147.6" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="328.0" cy="117" r="4.5" fill="#2088ff"/>
+<text x="339.0" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">GitHub Actions</text>
+<rect x="469.6" y="100" width="55.2" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="485.6" cy="117" r="4.5" fill="#019733"/>
+<text x="496.6" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">Vim</text>
+<rect x="534.8" y="100" width="114.0" height="34" rx="17" fill="#111821" stroke="#1f2a37"/>
+<circle cx="550.8" cy="117" r="4.5" fill="#94a3b8"/>
+<text x="561.8" y="122" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3">ShellCheck</text>
+</svg>
