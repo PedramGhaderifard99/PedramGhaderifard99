@@ -1,56 +1,40 @@
-<h1 align="center">Hi, I'm Pedram 👋</h1>
-<p align="center"><b>Linux System Administrator · LPIC-1</b></p>
+<div align="center">
 
-<p align="center">
-  <a href="https://pedramghaderifard99.github.io"><img src="https://img.shields.io/badge/Website-pedramghaderifard99.github.io-238636?style=flat&logo=githubpages&logoColor=white" alt="Website"></a>
-  <img src="https://img.shields.io/badge/LPIC--1-Certified-3fb950?style=flat&logo=linux&logoColor=white" alt="LPIC-1">
-  <a href="mailto:pedramghaderifard99@gmail.com"><img src="https://img.shields.io/badge/Email-contact-58a6ff?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<a href="https://www.gitskins.com"><img src="https://www.gitskins.com/api/section/hero?username=PedramGhaderifard99&theme=github-dark&mode=dark" alt="Pedram Ghaderifard" width="100%"></a>
 
-```bash
-$ whoami
-pedram, Linux sysadmin who just finished LPIC-1 and likes turning exam topics into real tools
+<img src="https://www.gitskins.com/api/section/highlights?username=PedramGhaderifard99&theme=github-dark&items=LPIC-1%20Certified|Linux%20Sysadmin|Bash%20Automation|systemd%20%26%20Security" alt="Highlights" width="100%">
 
-$ cat ~/focus.txt
-- Bash automation and shell scripting
-- systemd services, timers and journald
-- users, permissions and host security
-- logging, monitoring and backups
-```
+<a href="https://pedramghaderifard99.github.io"><img src="https://img.shields.io/badge/Website-pedramghaderifard99.github.io-238636?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
+<a href="mailto:pedramghaderifard99@gmail.com"><img src="https://img.shields.io/badge/Email-contact-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-### 🛠️ Toolbox
+</div>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white)
-![systemd](https://img.shields.io/badge/systemd-201A1A?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+### 👋 About me
 
-### 📌 Featured project
+Linux system administrator, **LPIC-1** certified. I like turning exam topics into real tools:
+Bash automation, systemd services and timers, users and permissions, logging, monitoring and backups.
+
+### 📊 Stats
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=PedramGhaderifard99&theme=github-dark&mode=light">
+  <img src="https://www.gitskins.com/api/section/stats?username=PedramGhaderifard99&theme=github-dark&mode=dark" alt="GitHub stats" width="100%">
+</picture>
+
+### 🛠️ Stack
+
+<img src="https://www.gitskins.com/api/section/stack?username=PedramGhaderifard99&theme=github-dark" alt="Tech stack" width="100%">
+
+### 📌 Projects
+
+<img src="https://www.gitskins.com/api/section/projects?username=PedramGhaderifard99&theme=github-dark" alt="Projects" width="100%">
 
 **[sysguard](https://github.com/PedramGhaderifard99/sysguard)**: a Linux health-check and admin toolkit in pure Bash.
+`health` · `users` · `logs` · `services` · `backup`. Runs from cron or systemd timers, logs to syslog,
+uses Nagios-style exit codes, with ShellCheck and tests in GitHub Actions.
 
-| Command | What it does |
-|---|---|
-| `sysguard health` | CPU load, memory, swap, disk and inode usage |
-| `sysguard users` | UID 0 accounts, empty passwords, sudoers, SUID binaries |
-| `sysguard logs` | failed SSH logins, brute-force IPs, sudo failures |
-| `sysguard services` | failed systemd units, listening ports, pending updates |
-| `sysguard backup` | tar.gz backups with SHA-256, rotation, verify, restore |
+### 🟩 Contributions
 
-Runs from cron or systemd timers, logs to syslog, uses Nagios-style exit codes, and has ShellCheck + tests in GitHub Actions CI.
+<img src="https://www.gitskins.com/api/section/heatmap?username=PedramGhaderifard99&theme=github-dark&style=jet" alt="Contribution heatmap" width="100%">
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PedramGhaderifard99&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedramGhaderifard99&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
-</p>
-
----
-
-<p align="center"><i>"Read the man page first." 🐧</i></p>
+<div align="center"><sub>Profile cards by <a href="https://www.gitskins.com">GitSkins</a> · 🐧 Read the man page first.</sub></div>
