@@ -15,15 +15,15 @@
 <text x="28" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#39d353">$</text><text x="44" y="34" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#7d8b99">ls -t ~/projects</text>
 <rect x="24.0" y="54" width="389.0" height="112" rx="10" fill="#111821" stroke="#1f2a37"/>
 <text x="42.0" y="84" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#22d3ee">sysguard</text>
-<text x="42.0" y="108" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#7d8b99"><tspan x="42.0" dy="0">No description yet.</tspan></text>
+<text x="42.0" y="108" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#7d8b99"><tspan x="42.0" dy="0">Linux health-check and admin toolkit in pure</tspan><tspan x="42.0" dy="17">Bash</tspan></text>
 <circle cx="48.0" cy="148" r="5" fill="#89e051"/>
 <text x="58.0" y="152" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e6edf3">Shell</text>
 <text x="395.0" y="152" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#f0b429">★ 0  <tspan fill="#7d8b99">⑂ 0</tspan></text>
 <rect x="427.0" y="54" width="389.0" height="112" rx="10" fill="#111821" stroke="#1f2a37"/>
-<text x="445.0" y="84" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#22d3ee">PedramGhaderifard99.github.io</text>
-<text x="445.0" y="108" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#7d8b99"><tspan x="445.0" dy="0">No description yet.</tspan></text>
-<circle cx="451.0" cy="148" r="5" fill="#e34c26"/>
-<text x="461.0" y="152" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e6edf3">HTML</text>
+<text x="445.0" y="84" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#22d3ee">product-data-harmonization</text>
+<text x="445.0" y="108" font-family="'Segoe UI',Inter,system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#7d8b99"><tspan x="445.0" dy="0">Cleaning and harmonizing product data from</tspan><tspan x="445.0" dy="17">three countries with Python (pandas) and SQL</tspan></text>
+<circle cx="451.0" cy="148" r="5" fill="#3572A5"/>
+<text x="461.0" y="152" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e6edf3">Python</text>
 <text x="798.0" y="152" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#f0b429">★ 0  <tspan fill="#7d8b99">⑂ 0</tspan></text>
 <rect x="24.0" y="180" width="389.0" height="112" rx="10" fill="#111821" stroke="#1f2a37"/>
 <text x="42.0" y="210" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#22d3ee">Guessnum</text>
